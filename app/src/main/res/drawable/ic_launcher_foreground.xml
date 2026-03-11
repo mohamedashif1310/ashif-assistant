@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White background circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-36,0a36,36 0,1 1,72 0a36,36 0,1 1,-72 0"/>
+    <!-- Calendar box -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M36,24h36v48h-36z"/>
+    <!-- Calendar grid lines -->
+    <path
+        android:strokeColor="#6750A4"
+        android:strokeWidth="2"
+        android:pathData="M36,36h36M36,48h36M36,60h36M48,24v48M60,24v48M72,24v48"/>
+    <!-- Calendar date highlight (using path instead of circle) -->
+    <path
+        android:fillColor="#6750A4"
+        android:pathData="M60,54a6,6 0,1 1,12 0a6,6 0,1 1,-12 0"/>
+</vector>
